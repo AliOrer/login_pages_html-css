@@ -8,3 +8,18 @@ Bu repo, HTML, CSS ve JavaScript kullanarak geliştirilmiş basit login sayfası
 --Temel yapılar,
 --Responsive tasarım örnekleri,
  ve dahası.
+
+## 📂 Project Catalog & Audit
+
+<!-- CATALOG:START -->
+
+**Total Projects:** `4` · **Total Files:** `7` · **Total Lines:** `725` · **Last Audit:** `07.12.2026 19:18 (TSI)`
+
+| Project | Files | Lines | Audit Status |
+| :--- | :--- | :---: | :--- |
+| [**1**](./1/) | 0 HTML · 1 CSS · 0 JS | `118` | ⚠️ No README |
+| [**2**](./2/) | 1 HTML · 1 CSS · 0 JS | `218` | ✅ Clean |
+| [**3**](./3/) | 1 HTML · 1 CSS · 0 JS | `169` | ⚠️ No README |
+| [**4**](./4/) | 1 HTML · 1 CSS · 0 JS | `220` | ⚠️ No README |
+
+<!-- CATALOG:END -->
